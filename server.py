@@ -16,10 +16,11 @@ app.add_middleware(
 
 print("🔄 Loading Whisper-base model...")
 model = WhisperModel(
-    "base",
+    "tiny",
     device="cpu",
     compute_type="int8"
 )
+
 print("✅ Whisper-base loaded")
 
 @app.post("/transcribe")
