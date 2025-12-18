@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+faster-whisper
+torch
+python-multipart
+ffmpeg-python
